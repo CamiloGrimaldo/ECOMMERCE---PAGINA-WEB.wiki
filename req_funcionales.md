@@ -17,3 +17,6 @@
 |RF- | Favoritos | El usuario puede marcar productos como favoritos |
 |RF- | Reseña de producto | El Usuario puede dar una reseña de  los productos  comprados y dejas un comentario en la pagina del producto | 
 | RF- |Sugerencia de producto | El sistema generara recomendaciones de productos según el historial de compras  |
+| RF- | Métodos de pago | El sistema permite registrar 2 formas de  transacciones por  PSE o pagos contra entrega | 
+|RF- | Validación de Pago | Se Valida la transacción con el proveedor de pagos y confirma compra | 
+|RF- | Cancelación Pedido | el usuario puede cancelar el pedido si aun no ha sido procesado | 
