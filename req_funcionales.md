@@ -2,21 +2,23 @@
 
 
 ## 1. carrito
-| código  | Requerimiento | Descripción |
-| - | - | - |
-|RF- | Búsqueda de productos | Permite buscar productos mediante filtros o palabras clave |
-|RF- | Ver productos disponibles | Muestra listado con nombre, precio y disponibilidad |
-|RF- | Agregar producto al carrito | Permite Agregar el producto al Carrito de compras |
-|RF- | Ver productos del carrito | Permite ver el listado completo de los productos del carrito |
-|RF- | Modificar cantidad producto carrito | Permite ajustar la cantidad respectiva del producto en el carrito |
-|RF- | Aumentar Producto Carrito | Permite Aumentar la cantidad de un producto en el carrito por 1 unidad | 
-|RF- | Disminuir producto Carrito | Permite Disminuir la cantidad del un producto en el carrito por 1 unidad | 
-|RF- | Ver Total Carrito | Permite ver el total de todos los productos en el carrito | 
-| RF- | Eliminar producto carrito | Permite eliminar un producto en especial del carrito | 
-| RF- | Generar Factura | Genera factura PDF con los datos del carrito como lo es  precios unitarios de los producto, impuesto, cantidad del producto, sub total, total, fecha y hora de la compra |
-|RF- | Favoritos | El usuario puede marcar productos como favoritos |
-|RF- | Reseña de producto | El Usuario puede dar una reseña de  los productos  comprados y dejas un comentario en la pagina del producto | 
-| RF- |Sugerencia de producto | El sistema generara recomendaciones de productos según el historial de compras  |
-| RF- | Métodos de pago | El sistema permite registrar 2 formas de  transacciones por  PSE o pagos contra entrega | 
-|RF- | Validación de Pago | Se Valida la transacción con el proveedor de pagos y confirma compra | 
-|RF- | Cancelación Pedido | el usuario puede cancelar el pedido si aun no ha sido procesado | 
+# Requerimientos Funcionales – Módulo Carrito
+
+| Código  | Requerimiento                    | Descripción                                                                                                      |
+|---------|----------------------------------|------------------------------------------------------------------------------------------------------------------|
+| RF-001  | Búsqueda de productos            | El sistema debe permitir buscar productos mediante palabras clave y filtros como categoría, precio y disponibilidad. |
+| RF-002  | Ver productos disponibles        | El sistema debe mostrar un listado de productos con nombre, precio, imagen y disponibilidad actual.               |
+| RF-003  | Agregar producto al carrito      | El sistema debe permitir agregar productos al carrito, iniciando la cantidad mínima en 1.                         |
+| RF-004  | Ver productos del carrito        | El sistema debe mostrar los productos agregados al carrito con nombre, precio unitario, cantidad y subtotal.      |
+| RF-005  | Modificar cantidad de producto   | El sistema debe permitir modificar la cantidad de un producto desde el carrito mediante un selector de cantidad.  |
+| RF-006  | Aumentar cantidad (+1)           | El sistema debe permitir aumentar en +1 la cantidad de un producto del carrito.                                   |
+| RF-007  | Disminuir cantidad (−1)          | El sistema debe permitir disminuir en −1 la cantidad de un producto, sin permitir cantidades menores a 1.         |
+| RF-008  | Ver total del carrito            | El sistema debe calcular y mostrar el total del carrito sumando subtotales e impuestos si aplica.                 |
+| RF-009  | Eliminar producto del carrito    | El sistema debe permitir eliminar un producto específico del carrito previa confirmación del usuario.             |
+| RF-010  | Generar factura PDF              | El sistema debe generar una factura en PDF con productos, precios unitarios, impuestos, subtotal, total, fecha y hora. |
+| RF-011  | Favoritos                        | El sistema debe permitir que el usuario marque o desmarque productos como favoritos.                              |
+| RF-012  | Reseña de producto               | El sistema debe permitir que el usuario deje una reseña y comentario sobre los productos comprados.               |
+| RF-013  | Sugerencia de producto           | El sistema debe generar recomendaciones automáticas basadas en el historial de compras del usuario.              |
+| RF-014  | Métodos de pago                  | El sistema debe ofrecer al menos dos métodos de pago: PSE y pago contra entrega.                                  |
+| RF-015  | Validación de pago               | El sistema debe validar las transacciones con el proveedor de pagos (PSE) y confirmar la compra si es exitosa.    |
+| RF-016  | Cancelación de pedido            | El sistema debe permitir al usuario cancelar el pedido mientras no haya sido procesado o enviado.                  |
